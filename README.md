@@ -1,10 +1,10 @@
-# RAI CUT
+# LABO
 
 > Made for India, the USA, the UK, the EU and Singapore only. We do not offer it for use in any other place. This notice does not change the MIT licence.
 
 A placeholder for RAI CUT code. No code ships here yet.
 
-RAI CUT skills live in [raicut-skills](https://github.com/arbx10/raicut-skills).
+RAI CUT's open skills live in [RITI](https://github.com/arbx10/RITI).
 
 ## Credits
 
