@@ -4,7 +4,7 @@
 
 A placeholder for RAI CUT code. No code ships here yet.
 
-RAI CUT's open skills live in [RITI](https://github.com/arbx10/RITI).
+RAI CUT's open skills live in [RITI](https://github.com/arbx10/raicut-skills).
 
 ## Credits
 
