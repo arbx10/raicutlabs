@@ -10,6 +10,8 @@ RAI CUT skills live in [raicut-skills](https://github.com/arbx10/raicut-skills).
 
 Made by Raj Basu (Aparajit Basu).
 
+Raj is a pretty weird and goofy guy. Raj keeps trying different things: daydreaming, design, business and building silly little things. Raj keeps having good luck.
+
 - LinkedIn: <https://www.linkedin.com/in/rajbasu>
 - Email: <contactrajbasu@gmail.com>
 - Business phone: +91 99586 25568
